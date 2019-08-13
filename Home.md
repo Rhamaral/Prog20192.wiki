@@ -1,1 +1,1 @@
-Welcome to the Prog20192 wiki! Have fun!
+Welcome to the Prog20192 wiki! I wish you good luck.
